@@ -10,7 +10,7 @@
 [![Python](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.md)
 [![Version](https://img.shields.io/badge/version-3.0.1-orange.svg)](VERSION)
-[![DBERT](https://img.shields.io/badge/Built%20at-DBERT%20Internship%20Program-blueviolet)](https://dbert.online/startups/portfolio/gayatri-ai)
+[![DBERT](https://img.shields.io/badge/Built%20at-DBERT%20Internship%20Program-blueviolet)](https://dbert.in/startups/portfolio/gayatri-ai)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 Gayatri is an **open, curriculum-free AI tutoring platform** — any school, institute, or teacher can upload their own course material and the platform turns it into an intelligent, personalized, and trackable tutoring experience. It runs entirely on-device via local SLMs (**no cloud required, no student data leaves the device**), and optionally syncs with a central server for teacher oversight, analytics, and institution-level reporting.
 
-> **Built at [DBERT](https://dbert.online/startups/portfolio/gayatri-ai) · Internship Program · Batch Aug–Oct 2026**  
+> **Built at [DBERT](https://dbert.in/startups/portfolio/gayatri-ai) · Internship Program · Batch Aug–Oct 2026**  
 > *Digital Blinc Education Research & Technology — India's AI Venture Studio, Delhi*
 
 ---
@@ -312,14 +312,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for code style, tool guidelines, and coop
 
 ## 🏢 Built at DBERT
 
-Gayatri AI was designed, built, and shipped by the engineering squad at **[DBERT](https://dbert.online/startups/portfolio/gayatri-ai)** — India's AI Venture Studio based in Delhi.
+Gayatri AI was designed, built, and shipped by the engineering squad at **[DBERT](https://dbert.in/startups/portfolio/gayatri-ai)** — India's AI Venture Studio based in Delhi.
 
 **DBERT** (Digital Blinc Education Research & Technology) incubates AI startups for equity, ships enterprise SaaS, and trains engineers through a production-grade fellowship program. Gayatri is one of the ventures built under the **DBERT Internship Program, Batch Aug–Oct 2026**.
 
-- 🌐 [dbert.online](https://dbert.online)
-- 📂 [Startup Portfolio](https://dbert.online/startups/portfolio)
-- 🎓 [DBERT Fellowship Program](https://dbert.online/learners/fellowship)
-- 💼 [Internship Portal](https://internship.dbert.online)
+- 🌐 [dbert.in](https://dbert.in)
+- 📂 [Startup Portfolio](https://dbert.in/startups/portfolio)
+- 🎓 [DBERT Fellowship Program](https://dbert.in/learners/fellowship)
+- 💼 [Internship Portal](https://lms.dbert.in)
 
 ---
 
@@ -332,6 +332,6 @@ MIT License — see [LICENSE.md](LICENSE.md) for details.
 <div align="center">
 <sub>
 Built with ❤️ for Indian students · Classes 9–12 · Curriculum-free · Privacy-first<br/>
-<a href="https://dbert.online/startups/portfolio/gayatri-ai">DBERT Internship Program · Batch Aug–Oct 2026</a>
+<a href="https://dbert.in/startups/portfolio/gayatri-ai">DBERT Internship Program · Batch Aug–Oct 2026</a>
 </sub>
 </div>
